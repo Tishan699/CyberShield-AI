@@ -17,13 +17,13 @@ The project develops and compares three Machine Learning algorithms to identify 
 - Detect normal and malicious network activities.
 - Compare model performance and select the best model.
 
-## 🤖 Machine Learning Algorithms
+##  Machine Learning Algorithms
 
 1. Random Forest
 2. Support Vector Machine (SVM)
 3. XGBoost
 
-## 📊 Dataset
+##  Dataset
 
 *UNSW-NB15**
 
